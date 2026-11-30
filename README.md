@@ -10,7 +10,7 @@ I build tools that control what coding agents can do and test when a monitor sho
 
 - [Secure Agent Gateway](https://github.com/oyinkanchekwas/secure-agent-gateway) checks signed tool requests against role permissions and approval rules before execution. [Version 0.5.0](https://github.com/oyinkanchekwas/secure-agent-gateway/releases/tag/v0.5.0) adds policies that can depend on the order of earlier tool actions.
 - [Agentic Security Control Bench](https://github.com/oyinkanchekwas/agentic-security-control-bench) tests whether coding-agent monitors stop unsafe actions and let permitted work continue. [Version 0.4.1](https://github.com/oyinkanchekwas/agentic-security-control-bench/releases/tag/v0.4.1) has 320 core synthetic traces and a separate set of 160 adversarial traces.
-- [Low-Resource NLP Toolkit](https://github.com/oyinkanchekwas/low-resource-nlp-toolkit) is a [Python package](https://pypi.org/project/low-resource-nlp-toolkit/) for multilingual text preparation, language routing, and code-switching analysis. The [AfriSenti study](https://oyinkanchekwas.github.io/low-resource-nlp-toolkit/benchmark/) tested version 0.3.0 on 18,402 held-out tweets in five languages.
+- [Low-Resource NLP Toolkit](https://github.com/oyinkanchekwas/low-resource-nlp-toolkit) [0.4.0](https://pypi.org/project/low-resource-nlp-toolkit/0.4.0/) is a Python package for multilingual text preparation, language routing, and code-switching analysis. The [AfriSenti study](https://oyinkanchekwas.github.io/low-resource-nlp-toolkit/benchmark/) tested version 0.3.0 on 18,402 held-out tweets in five languages.
 
 ## Open-source contributions
 
