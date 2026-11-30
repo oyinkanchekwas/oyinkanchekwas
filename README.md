@@ -2,7 +2,11 @@
 
 **AI Researcher and Engineer**
 
-I build tools that control what coding agents can do and test when a monitor should intervene. At the University of Hull, my PhD in Data Science and AI examines how language models interpret emotion in multilingual Afrobeats lyrics. My responsible AI work includes community-led governance of cultural heritage data.
+I build and evaluate agentic systems, with a focus on what coding agents can do and when a monitor should intervene. My engineering work covers tool permissions and approval workflows, with benchmarks that test whether monitors stop unsafe actions and let permitted work continue. I also build tools for evidence screening and research workflows.
+
+At the University of Hull, my PhD in Data Science and AI examines emotion in multilingual Afrobeats lyrics. I study how code-switching and cultural context affect the interpretation of emotion. The Python tools I develop support African-language text preparation, language routing, and evaluation.
+
+My responsible AI work includes community-led governance of cultural heritage data. Through British Academy ODA and UNESCO projects, I have contributed to work on AI literacy, intellectual property, and digital visibility for cultural heritage practitioners. At Hull, I teach machine learning, natural language processing, and deep learning labs to MSc students, as well as physics to undergraduates.
 
 [Research portfolio](https://oyinkanchekwas.github.io/) · [ORCID](https://orcid.org/0009-0002-7399-2330) · [Website](https://oyinkanchekwas.com) · [LinkedIn](https://www.linkedin.com/in/oyinkan-chekwas/)
 
