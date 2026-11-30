@@ -1,79 +1,32 @@
 # Oyinkansola Onwuchekwa (KKC)
 
-**AI Researcher and Engineer**<br>
-PhD Researcher in Data Science and AI, University of Hull<br>
-Agentic systems | Coding-agent evaluation | AI safety and assurance | Responsible AI | Multilingual NLP
+**AI Researcher and Engineer**
 
-I build and evaluate agentic systems, with a focus on coding-agent controls and trace-level evaluation. My wider research covers responsible AI, multilingual NLP, low-resource African languages, and culturally grounded emotion modelling.
+I build tools that control what coding agents can do and test when a monitor should intervene. At the University of Hull, my PhD in Data Science and AI examines how language models interpret emotion in multilingual Afrobeats lyrics. My responsible AI work includes community-led governance of cultural heritage data.
 
-I am currently a PhD Researcher in Data Science and AI at the University of Hull, where my thesis explores cross-cultural musical elements, emotional expression, and genre characteristics in contemporary global music lyrics using NLP and deep learning. I was awarded a fully funded Faculty of Science and Engineering PhD Scholarship in Data Science. I also teach machine learning, NLP, and deep learning laboratory sessions to MSc students, Physics to Undergraduate students, supporting practical model development, Python engineering, and applied AI evaluation.
+[Research portfolio](https://oyinkanchekwas.github.io/) · [ORCID](https://orcid.org/0009-0002-7399-2330) · [Website](https://oyinkanchekwas.com) · [LinkedIn](https://www.linkedin.com/in/oyinkan-chekwas/)
 
-[Website](https://oyinkanchekwas.com) | [Research portfolio](https://oyinkanchekwas.github.io) | [LinkedIn](https://www.linkedin.com/in/oyinkan-chekwas/)
+## Selected projects
 
-## Research Focus
+- [Secure Agent Gateway](https://github.com/oyinkanchekwas/secure-agent-gateway) checks signed tool requests against role permissions and approval rules before execution. [Version 0.5.0](https://github.com/oyinkanchekwas/secure-agent-gateway/releases/tag/v0.5.0) adds policies that can depend on the order of earlier tool actions.
+- [Agentic Security Control Bench](https://github.com/oyinkanchekwas/agentic-security-control-bench) tests whether coding-agent monitors stop unsafe actions and let permitted work continue. [Version 0.4.1](https://github.com/oyinkanchekwas/agentic-security-control-bench/releases/tag/v0.4.1) has 320 core synthetic traces and a separate set of 160 adversarial traces.
+- [Low-Resource NLP Toolkit](https://github.com/oyinkanchekwas/low-resource-nlp-toolkit) is a [Python package](https://pypi.org/project/low-resource-nlp-toolkit/) for multilingual text preparation, language routing, and code-switching analysis. The [AfriSenti study](https://oyinkanchekwas.github.io/low-resource-nlp-toolkit/benchmark/) tested version 0.3.0 on 18,402 held-out tweets in five languages.
 
-- **Agentic systems and security:** Request authentication, tool permissions, approval controls, session-aware policies, and redacted audit records.
-- **Coding-agent evaluation and assurance:** Trace-level benchmarks, evidence localisation, intervention timing, causal policy probes, and safety-utility measurement.
-- **Responsible AI and cultural data governance:** Community-led governance, digital and AI literacy, bias-aware NLP, ethical dataset use, and locally responsible research practice.
-- **Low-resource and multilingual NLP:** African language processing, code-mixed text, tokenisation, language identification, cross-lingual transfer, and evaluation for underrepresented languages.
-- **Emotion recognition and music AI:** Fine-grained emotion modelling for multilingual lyrics, cultural context, class imbalance, and responsible interpretation of affective labels.
-- **Retrieval and research systems:** Retrieval-augmented classification, evidence screening, provenance, structured outputs, and reproducible research workflows.
+## Open-source contributions
 
-## Selected Public Projects
+- [Haystack #11630](https://github.com/deepset-ai/haystack/pull/11630): fixed a case where the query expander could turn a string into one query per character.
+- [Sentence Transformers #3838](https://github.com/huggingface/sentence-transformers/pull/3838): added a warning when contrastive loss receives labels outside the expected binary values.
 
-- [Secure Agent Gateway](https://github.com/oyinkanchekwas/secure-agent-gateway)
-  A Python gateway for authenticated agent tool requests, role and parameter policies, request-bound approvals, and redacted audit records. Version 0.5.0 adds sequence-aware controls, bounded policy checking, policy-change analysis, and causal-temporal probe synthesis.
+## Funding and academic service
 
-- [Agentic Security Control Bench](https://github.com/oyinkanchekwas/agentic-security-control-bench)
-  A DOI-archived contrastive benchmark for evaluating coding-agent monitors. Its v0.4.1 release contains a 320-trace benchmark and a separate 160-trace adversarial holdout, with measures for prevention, permitted-task retention, evidence grounding, intervention timing, calibration, and approval burden.
+- **AI.RDN+ Small Grants 2026:** funding for my research on tracing agent actions in supervised studies with code-mixed cultural data.
+- **Doctoral scholarship:** fully funded Faculty of Science and Engineering PhD Scholarship in Data Science, University of Hull.
+- **Peer review:** member of the UKRI Peer Review Colleges for ESRC, EPSRC, and NERC. Reviewer for ICLR and the Deep Learning Indaba.
+- **Teaching and professional membership:** Associate Fellow of Advance HE (AFHEA) and professional member of BCS, The Chartered Institute for IT. I teach machine learning, natural language processing, and deep learning labs to MSc students, as well as physics to undergraduates.
 
-- [Low-Resource NLP Toolkit](https://github.com/oyinkanchekwas/low-resource-nlp-toolkit)
-  A released Python package for African language pre-processing, selective language routing, code-switch audits, emotion-label mapping, and coverage-aware evaluation. Its pinned [AfriSenti benchmark](https://oyinkanchekwas.github.io/low-resource-nlp-toolkit/benchmark/) covers 18,402 held-out test examples across five languages. Available on [PyPI](https://pypi.org/project/low-resource-nlp-toolkit/).
+## Publications and talks
 
-- [Multilingual DimStance Baselines](https://github.com/oyinkanchekwas/multilingual-dimstance-baselines)
-  Reproducible baselines for SemEval-2026 Task 3, Track B, with fixed data hashes, grouped out-of-fold evaluation, low-resource training budgets, and uncertainty intervals. Aspect conditioning reduced test macro RMSE from 1.343 to 1.323.
-
-- [Coding Agent Failure Atlas](https://github.com/oyinkanchekwas/coding-agent-failure-atlas)
-  A labelled synthetic trace dataset for coding-agent monitor research, with evidence spans, intervention points, and safer counterfactuals.
-
-- [Coding Agent Monitor Lab](https://github.com/oyinkanchekwas/coding-agent-monitor-lab)
-  An evaluation harness for testing whether monitors catch risky coding-agent traces using structured evidence and localised failure labels.
-
-## Publications, Papers, and Research Outputs
-
-- Co-author and presenter, **Digital Humanities 2025, Lisbon**: locally responsible artificial intelligence frameworks for community-led digital data governance of cultural heritage in Burkina Faso.
-- Co-author, **Detection of Persuasion in Memes Across Languages with Ensemble Learning and External Knowledge**: multilingual persuasion detection work in the ACL/SemEval shared-task research space.
-- Research contributor on **British Academy ODA** and **UNESCO capacity-building** work for responsible technology use, AI literacy, intellectual property, digital visibility, and intangible cultural heritage practitioners.
-- PhD research on multilingual emotion recognition, retrieval-augmented classification, African language processing, and culturally grounded music emotion modelling.
-
-## Academic and Professional Service
-
-- **UKRI Member, EPSRC and NERC Peer Review Colleges**
-- Reviewer, **International Conference on Learning Representations**
-- Reviewer, **The Deep Learning Indaba**
-- Associate Fellow, **Advance HE**
-- Professional Member, **BCS - The Chartered Institute for IT**
-
-## Speaking and Public Engagement
-
-- Panel Speaker, 6th European Chatbot and Conversational AI Summit, Edinburgh
-- Co-author and Presenter, Digital Humanities 2025, Lisbon
-- Invited Speaker, PyCon Lithuania 2025
-- Lead Organiser and Speaker, Towards Transparent and Responsible AI Conference, University of Hull
-- Invited Speaker, Pint of Science UK, Hull
-- Featured Contributor, BBC News Interview for National AI Day
-
-## Technical Stack
-
-**Languages and frameworks:** Python, PyTorch, TensorFlow, Hugging Face Transformers, scikit-learn, LangChain, LangGraph, Bash<br>
-**Agent systems and assurance:** coding-agent evaluation, policy enforcement, approval workflows, audit logging, agent security, and model evaluation<br>
-**AI and NLP:** multilingual NLP, low-resource language processing, emotion classification, model fine-tuning, RAG, and bias and fairness metrics<br>
-**Data and engineering:** pandas, NumPy, reproducible research tooling, structured JSON/CSV outputs, Git, Docker, Azure<br>
-**Human languages:** English, Yoruba, Spanish, French
-
-## Links
-
-- Website: [oyinkanchekwas.com](https://oyinkanchekwas.com)
-- Research portfolio: [oyinkanchekwas.github.io](https://oyinkanchekwas.github.io)
-- LinkedIn: [linkedin.com/in/oyinkan-chekwas](https://www.linkedin.com/in/oyinkan-chekwas/)
-- GitHub: [github.com/oyinkanchekwas](https://github.com/oyinkanchekwas)
+- **SemEval 2024:** co-authored a [paper on multilingual persuasion detection in memes](https://aclanthology.org/2024.semeval-1.20/).
+- **Digital Humanities 2025, Lisbon:** co-authored and presented work on community-led governance of cultural heritage data in Burkina Faso. The abstract appears in the [conference book of abstracts](https://zenodo.org/records/19494802).
+- **PyCon Ireland 2026:** [Who Is Python's NLP Stack Built For? Lessons from African Languages](https://pycon.ie/schedule/).
+- **Newland Music Lecture Series, 2026:** How Do Machines Read Afrobeats? Music, Emotion, Language, and Cultural Context.
