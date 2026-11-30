@@ -6,7 +6,7 @@ Agentic systems | Coding-agent evaluation | AI safety and assurance | Responsibl
 
 I build and evaluate agentic systems, with a focus on coding-agent controls and trace-level evaluation. My wider research covers responsible AI, multilingual NLP, low-resource African languages, and culturally grounded emotion modelling.
 
-I am currently a PhD Researcher in Data Science and AI at the University of Hull, where my thesis explores cross-cultural musical elements, emotional expression, and genre characteristics in contemporary global music lyrics using NLP and deep learning. I was awarded a fully funded Faculty of Science and Engineering PhD Scholarship in Data Science. I also teach machine learning, NLP, and deep learning laboratory sessions to MSc students, supporting practical model development, Python engineering, and applied AI evaluation.
+I am currently a PhD Researcher in Data Science and AI at the University of Hull, where my thesis explores cross-cultural musical elements, emotional expression, and genre characteristics in contemporary global music lyrics using NLP and deep learning. I was awarded a fully funded Faculty of Science and Engineering PhD Scholarship in Data Science. I also teach machine learning, NLP, and deep learning laboratory sessions to MSc students, Physics to Undergraduate students, supporting practical model development, Python engineering, and applied AI evaluation.
 
 [Website](https://oyinkanchekwas.com) | [Research portfolio](https://oyinkanchekwas.github.io) | [LinkedIn](https://www.linkedin.com/in/oyinkan-chekwas/)
 
